@@ -1,0 +1,6 @@
+{
+  "name": "Momentum 360 Redesign",
+  "description": "A cinematic, liquid-glass redesigned homepage prototype for Momentum 360 content marketing agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
